@@ -1,8 +1,8 @@
 pluginManagement {
     repositories {
-        google() // <-- REMOVE the .content { ... } block
-        mavenCentral()
         gradlePluginPortal()
+        google()
+        mavenCentral()
     }
 }
 dependencyResolutionManagement {
